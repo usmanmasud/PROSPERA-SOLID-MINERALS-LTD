@@ -57,7 +57,7 @@ export default function App() {
       </main>
 
       <footer>
-        <div className="wrap">© {new Date().getFullYear()} {company.name}</div>
+        <div className="wrap">© {new Date().getFullYear()} {company.name} · <a href="./privacy.html">Privacy policy</a></div>
       </footer>
     </>
   )

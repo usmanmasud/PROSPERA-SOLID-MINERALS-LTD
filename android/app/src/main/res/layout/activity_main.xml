@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/green"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout style="@style/Section" android:paddingTop="24dp">
+            <TextView style="@style/Body" android:text="@string/company" android:textColor="@android:color/white" android:textStyle="bold" />
+            <TextView style="@style/Heading" android:layout_marginTop="40dp" android:text="@string/headline" android:textColor="@android:color/white" android:textSize="36sp" />
+            <TextView style="@style/Body" android:layout_marginTop="16dp" android:text="@string/intro" android:textColor="@color/on_green" android:textSize="18sp" />
+            <Button android:id="@+id/enquire" style="@style/YellowButton" android:layout_marginTop="28dp" android:text="@string/enquire" />
+        </LinearLayout>
+
+        <!-- The five rock colours from the website's drill core -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:importantForAccessibility="no">
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="11" android:background="#8D9A94" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="8" android:background="#2F7D66" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="13" android:background="#D9DEDB" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="9" android:background="#E6C831" />
+            <View android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="12" android:background="#345F8C" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/services" style="@style/Section" android:background="@android:color/white">
+            <TextView style="@style/Heading" android:text="@string/services" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/minerals" style="@style/Section" android:background="@color/pale">
+            <TextView style="@style/Heading" android:text="@string/minerals" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/contact" style="@style/Section">
+            <TextView style="@style/Heading" android:text="@string/contact" android:textColor="@android:color/white" />
+            <TextView style="@style/Body" android:layout_marginTop="12dp" android:text="@string/contact_text" android:textColor="@color/on_green" />
+            <TextView style="@style/Body" android:layout_marginTop="12dp" android:autoLink="email" android:text="@string/email" android:textColor="@color/on_green" android:textColorLink="@color/yellow" />
+
+            <TextView style="@style/Label" android:labelFor="@id/name" android:text="@string/name" />
+            <EditText android:id="@+id/name" style="@style/Field" android:autofillHints="name" android:inputType="textPersonName|textCapWords" />
+            <TextView style="@style/Label" android:labelFor="@id/reply" android:text="@string/reply" />
+            <EditText android:id="@+id/reply" style="@style/Field" android:importantForAutofill="no" android:inputType="textEmailAddress" />
+            <TextView style="@style/Label" android:labelFor="@id/message" android:text="@string/message" />
+            <EditText android:id="@+id/message" style="@style/Field" android:gravity="top" android:importantForAutofill="no" android:inputType="textMultiLine|textCapSentences" android:minLines="4" />
+            <Button android:id="@+id/send" style="@style/YellowButton" android:layout_marginTop="20dp" android:text="@string/send" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

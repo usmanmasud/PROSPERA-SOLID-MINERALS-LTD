@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- All the text in the app. Keep it the same as src/company.js on the website. -->
+<resources>
+    <string name="app_name">Prospera Minerals</string>
+    <string name="company">Prospera Solid Minerals Ltd</string>
+    <string name="email">admin@prosperasolidmineralsltd.com.ng</string>
+
+    <string name="headline">Solid minerals, from the ground to the buyer.</string>
+    <string name="intro">We explore, source, process, trade and supply solid minerals.</string>
+    <string name="enquire">Make an enquiry</string>
+
+    <string name="services">What we do</string>
+    <string-array name="service_names">
+        <item>Exploration</item>
+        <item>Sourcing</item>
+        <item>Processing</item>
+        <item>Trading</item>
+        <item>Supply</item>
+    </string-array>
+    <string-array name="service_texts">
+        <item>We study the ground first: field mapping, sampling and testing to find out what is there and whether it is worth mining.</item>
+        <item>We find minerals to match what a buyer needs, working with mine owners and local producers.</item>
+        <item>Raw material is sorted, crushed, washed or graded so it reaches the size and quality the buyer asked for.</item>
+        <item>We buy from producers and sell to manufacturers and dealers, with quantity, grade and price agreed in writing.</item>
+        <item>We arrange loading and delivery, for a single order or for regular shipments.</item>
+    </string-array>
+
+    <string name="minerals">Minerals</string>
+    <string-array name="mineral_groups">
+        <item>Metal ores</item>
+        <item>Battery and technology minerals</item>
+        <item>Industrial minerals</item>
+        <item>Gemstones</item>
+    </string-array>
+    <string-array name="mineral_items">
+        <item>Lead, zinc, tin, iron, copper, manganese</item>
+        <item>Lithium, tantalite, columbite</item>
+        <item>Limestone, kaolin, barite, gypsum, feldspar, quartz</item>
+        <item>Tourmaline, sapphire, aquamarine, topaz</item>
+    </string-array>
+
+    <string name="contact">Buying or selling minerals?</string>
+    <string name="contact_text">Tell us the mineral, the quantity and where it is or where it needs to go.</string>
+    <string name="name">Name</string>
+    <string name="reply">Phone or email</string>
+    <string name="message">What do you need?</string>
+    <string name="send">Write to us</string>
+    <string name="required">Please fill this in</string>
+    <string name="email_subject">Mineral enquiry</string>
+    <string name="no_email_app">No email app found. Write to %1$s</string>
+</resources>
